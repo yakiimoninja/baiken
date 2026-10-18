@@ -2,9 +2,9 @@ use colored::Colorize;
 use crate::{Context, EMBED_COLOR, Error, check::guild_er_enabled};
 use poise::{CreateReply, serenity_prelude::CreateEmbed};
 
-/// Display Baiken stats.
+/// Display Baiken status.
 #[poise::command(prefix_command, slash_command)]
-pub async fn stats(ctx: Context<'_>) -> Result<(), Error> {
+pub async fn status(ctx: Context<'_>) -> Result<(), Error> {
 
     let cache = ctx.cache();
     let guild_ids = cache.guilds();

@@ -8,5 +8,5 @@ pub mod moves;
 pub mod register;
 pub mod report;
 pub mod settings;
-pub mod stats;
+pub mod status;
 pub mod update;

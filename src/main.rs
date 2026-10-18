@@ -111,7 +111,7 @@ async fn main() {
             register::register(),
             report::report(),
             settings::settings(),
-            stats::stats(),
+            status::status(),
             update::update(),
         ],
         // The global error handler for all error cases that may occur
