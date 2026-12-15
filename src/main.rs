@@ -21,7 +21,7 @@ pub struct Data {
     db: Arc<Mutex<SqlConnection>>
 }
 
-pub const CHARS: [&str; 34] = [
+pub const CHARS: [&str; 35] = [
     "A.B.A",
     "Anji Mito",
     "Asuka R",
@@ -47,6 +47,7 @@ pub const CHARS: [&str; 34] = [
     "Nagoriyuki",
     "Potemkin",
     "Queen Dizzy",
+    "Ragna the Bloodedge",
     "Ramlethal Valentine",
     "Robo-Ky",
     "Sin Kiske",
